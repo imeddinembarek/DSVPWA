@@ -32,5 +32,5 @@ jobs:
           ./sonar-scanner-*/bin/sonar-scanner \
             -Dsonar.projectKey=tp-sast \
             -Dsonar.sources=. \
-            -Dsonar.host.url=https://VOTRE_LIEN_CLOUDFLARE \
+            -Dsonar.host.url=https://earl-brain-ricky-miller.trycloudflare.com \
             -Dsonar.login=$SONAR_TOKEN
